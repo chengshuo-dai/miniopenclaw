@@ -1,0 +1,26 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+
+# Node / Next
+frontend/node_modules/
+frontend/.next/
+
+# Local env / secrets
+backend/config/.env
+.env
+
+# Local generated/cache data
+backend/storage/
+backend/memory_module_v1/storage/
+output/
+.playwright-cli/
+
+# Optional: local chat history, remove this line if you want to publish demo sessions
+backend/memory_module_v1/sessions/
+
+# Local knowledge datasets / large PDFs
+backend/knowledge/
