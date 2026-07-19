@@ -11,22 +11,6 @@ Mini-OpenClaw is a local, file-first, auditable AI agent workspace. It keeps con
 - Builds the system prompt from editable local workspace files.
 - Optionally integrates Langfuse for prompt, tool, memory, and trace observability.
 
-## Screenshots
-
-### Workspace
-
-![](./page_show1.png)
-![](./Snipaste_2026-03-18_21-42-43.png)
-
-### Prompt-Attack Defense
-
-![](./guardain_test.png)
-![](./guardain_test_langfuse.png)
-
-### Distilled Memory Examples
-
-![](./database_schema.png)
-
 ## Who This Is For
 
 This project is intended for developers who want to learn from, extend, and customize a practical local agent workspace.
